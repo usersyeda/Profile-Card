@@ -1,0 +1,57 @@
+body{
+     background: linear-gradient(to right, #172b60,#fff);
+}
+.card{
+    border: 1px solid white;
+    margin-left: 500px;
+    margin-top: 150px;
+    height: 400px;
+    width: 300px;
+    background-color:white;
+}
+.card h1 {
+    margin-left: 20px;
+    margin-top: 2px;
+    color: black;
+
+}
+.card h2{
+    margin-left: 85px;
+    line-height: 10px;
+    color: black;
+}
+.card img{
+    height: 100px;
+    margin-left:100px ;
+    border-radius: 50%;
+    border: 1px solid black;
+    margin-top: 8px;
+}
+.skillcard{
+    color: white;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    margin-left: 50px;
+}
+.skillcard button {
+  width: 100px;
+  padding: 10px;
+  background-color: #172b60;
+  color: white;
+  margin-top: 5px;
+  box-shadow: 0 0 10px white;
+  transition: 0.3s ease;
+}
+
+.skillcard button:hover {
+  border: 2px solid white;
+  box-shadow: 0 0 10px white;
+}
+
+.icons{
+    margin-left: 20px;
+    color: black;
+    
+}
